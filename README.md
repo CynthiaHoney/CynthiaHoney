@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm CynthiaHoney 🚀
 
-<!--
-**CynthiaHoney/CynthiaHoney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Mobile developer.
 
-Here are some ideas to get you started:
+> Hi everyone! I'm an Android developer who enjoys board games. Mostly Rust. Breaking things in a test environment. 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Into meditation
+- Collecting hobbies faster than time
+
+### Toolbox
+
+- Swift & iOS, Bash, Python & FastAPI, Python & PyTorch, C & Linux, Python & pandas
